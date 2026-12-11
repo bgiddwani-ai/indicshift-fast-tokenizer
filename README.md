@@ -108,3 +108,7 @@ Base: Chariot-AI/indic-shift at `01683e9dbb8a4c68f0b52edeeb494fee99bab6d1`.
 Modified package: `1.0.0+native.1`; extension: `0.1.0`.
 See [native/README.md](native/README.md) and [SPEC.md](SPEC.md).
 Original Apache-2.0 and Unicode-3.0 notices are retained.
+
+The original upstream CI/release definitions are archived under
+`.github/upstream-workflows/`; the active workflow builds and validates this native
+derivative. Distribution checks include the native source and benchmark runner.
